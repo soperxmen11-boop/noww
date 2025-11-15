@@ -1,0 +1,14 @@
+
+CHANGES (UI redesign) - SUMMARY
+- Inserted modern header with Skipi mascot and action buttons (theme toggle, mini-game placeholder, share).
+- Updated CSS palette via :root variables (light modern palette), imported 'Cairo' Arabic font.
+- Added UI polish CSS (cards, shadows, rounded corners, buttons) without changing app functionality.
+- Added theme toggle (light/dark) persisted in localStorage.
+- Updated manifest to include theme_color and background_color.
+- Added 'assets/icons/skipi.svg' as mascot asset.
+- No functional code of the app modified (data files, service worker, and core JS untouched) — only UI layer and small helpers for buttons.
+
+NEXT STEPS (suggested):
+- Split quran.json (lazy-load) to improve initial load.
+- Improve service worker caching strategy for large JSON files.
+- Prepare Play Store assets (screenshots, feature graphic) and privacy policy.
